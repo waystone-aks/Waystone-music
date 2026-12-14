@@ -149,7 +149,7 @@ class _MusicHomeState extends State<MusicHome> {
         ])),
       ])),
       bottomNavigationBar: wide ? null : NavigationBar(
-        selectedIndex: tab.clamp(0, 3),
+        selectedIndex: tab.clamp(0, 3).toInt(),
         onDestinationSelected: (v) => setState(() => tab = v),
         destinations: const [
           NavigationDestination(icon: Icon(Icons.home_outlined), label: 'Home'),
